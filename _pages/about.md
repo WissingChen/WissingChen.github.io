@@ -22,6 +22,7 @@ Research
 
 News
 ======
+- 2026-05: Two paper are accepted by **ICML 2026** !🎉
 - 2026-02: Two paper are accepted by **CVPR 2026** !🎉
 - 2026-01: One paper is accepted by **ICLR 2026** !🎉
 - 2025-11: One T-IP paper is selected as the **ESI Highly Cited Paper**!
@@ -43,6 +44,7 @@ Activitiess
 - IEEE Transactions on Pattern Analysis and Machine Intelligence
 - IEEE Transactions on Image Processing
 - IEEE Transactions on Neural Networks and Learning Systems
+- IEEE Transactions on Multimedia
 - Pattern Recognition
 - Visual Computer
 
@@ -51,7 +53,7 @@ Activitiess
 - IEEE/CVF International Conference on Computer Vision (ICCV)
 - European Conference on Computer Vision (ECCV)
 - AAAI Conference on Artificial Intelligence (AAAI)
-- Conference on Neural Information Processing Systems (NeurIPS)
+- Conference on Neural Information Processing Systems   (NeurIPS)
 - International Conference on Learning Representations (ICLR)
 - International Conference on Machine Learning (ICML)
 - ACM Multimedia (ACM MM)
