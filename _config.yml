@@ -25,9 +25,9 @@ author:
   avatar           : "bio-photo-me.jpg"
   name             : "Weixing Chen"
   pronouns         : # example: "she/her"  
-  bio              : "Half of my body is made up of caffeine, and as for the other half, I guess it must be alcohol."
-  location         : "Guangzhou"
-  employer         : # "Red Brick University"
+  bio              : "Causal Inference & Embodied AI"
+  location         : "Guangzhou, China"
+  employer         : "Sun Yat-sen University"
   uri              : # URL
   email            : "chenwx228@mail2.sysu.edu.cn" 
 

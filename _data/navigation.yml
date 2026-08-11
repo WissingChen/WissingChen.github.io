@@ -1,34 +1,21 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-
-
-# CV
-#### 三个方向
-# Causal
-# Embodied
-# Medical
-# Blog 写一些文档
 main:
-  - title: "CV"
-    url: /cv/
+  - title: "About Me"
+    url: /#about-me
 
-  # - title: "Publications"
-  #   url: /publications/
+  - title: "News"
+    url: /#news
 
-  # - title: "Talks"
-  #   url: /talks/    
+  - title: "Publications"
+    url: /#publications
 
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  - title: "Blog Posts"
+  - title: "Experience"
+    url: /#experience
+
+  - title: "Honors"
+    url: /#honors-and-awards
+
+  - title: "Activities"
+    url: /#academic-activities
+
+  - title: "Blog"
     url: /year-archive/
-    
-  # - title: "Guide"
-  #   url: /markdown/
