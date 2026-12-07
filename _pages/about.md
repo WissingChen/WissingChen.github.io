@@ -9,7 +9,7 @@ redirect_from:
 
 <div class="home-editorial">
   <header class="home-hero">
-    <p class="home-hero__intro">I am currently pursuing a Ph.D. at the School of Computer Science, Sun Yat-sen University, under the supervision of Prof. <a href="http://www.linliang.net/">Lin Liang</a> and Prof. <a href="https://yangliu9208.github.io/">Liu Yang</a> in the <a href="https://www.sysu-hcp.net/">Human-Cyber-Physical Intelligence Integration (HCP-I2)</a> Lab. My research focuses on causal inference and embodied intelligence, with an emphasis on robust multimodal learning and applications in medical image analysis.</p>
+    <p class="home-hero__intro">I am currently pursuing a Ph.D. at the School of Computer Science, Sun Yat-sen University, under the supervision of Prof. <a href="http://www.linliang.net/">Lin Liang</a> and Prof. <a href="https://yangliu9208.github.io/">Liu Yang</a> in the <a href="https://www.sysu-hcp.net/">Human-Cyber-Physical Intelligence Integration (HCP-I2)</a> Lab. My research explores how AI agents understand the world through causal multimodal learning, interact with the physical world through embodied intelligence, and transform it through physical spatial reasoning.</p>
     <p class="home-hero__personal">In my spare time, I enjoy video games, movies, cooking, and popular culture in all its forms. I also love traveling and exploring every corner of a city on foot.</p>
     <p class="home-hero__motto">Greatness from small beginnings.</p>
   </header>
@@ -22,7 +22,7 @@ redirect_from:
     <ol class="research-list">
       <li><span class="research-list__index">01</span><h3>Multi-modal Causality</h3></li>
       <li><span class="research-list__index">02</span><h3>Embodied AI</h3></li>
-      <li><span class="research-list__index">03</span><h3>Spatial Reasoning</h3></li>
+      <li><span class="research-list__index">03</span><h3>Physical Spatial Reasoning</h3></li>
     </ol>
   </section>
 
